@@ -78,7 +78,7 @@ Atualmente, estou em busca da minha primeira oportunidade profissional na área 
 
 ## 🚀 Projetos em destaque
 
-### 🌸 Lúmina — Aplicativo de Monitoramento de Atividade Menstrual
+###  Lúmina — Aplicativo Mobile
 
 Projeto desenvolvido como Trabalho de Conclusão de Curso na ETEC de Itanhaém, em 2025.
 
@@ -91,7 +91,6 @@ Aplicativo mobile desenvolvido para auxiliar no acompanhamento do ciclo menstrua
 - Previsão das próximas menstruações.
 - Registro de sintomas físicos e emocionais.
 - Estatísticas e informações sobre o ciclo.
-- Área educativa sobre saúde íntima.
 
 **Tecnologias:** Flutter, Dart, PHP, MySQL e Apache.
 
@@ -150,12 +149,6 @@ Aplicação de comércio eletrônico desenvolvida para explorar conceitos de des
 - Formação: 2023 – 2025.
 - Qualificação em Desenvolvimento Web e Mobile.
 
-### 🏆 Certificados e atividades acadêmicas
-
-- Apresentação de trabalho na **28ª Mostra de TCC da ETEC de Itanhaém**, realizada em 5 de dezembro de 2025.
-- Desenvolvimento do projeto Lúmina como Trabalho de Conclusão de Curso.
-
----
 
 ## 📊 Estatísticas do GitHub
 
