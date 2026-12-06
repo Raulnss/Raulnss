@@ -72,7 +72,7 @@ Atualmente, estou em busca da minha primeira oportunidade profissional na área 
 
 ## 🚀 Projetos em destaque
 
-### 🌸 [Lúmina — Aplicativo Mobile (TCC)](https://github.com)
+###  [Lúmina — Aplicativo Mobile (TCC)](https://github.com)
 > *Trabalho de Conclusão de Curso desenvolvido na ETEC de Itanhaém (2025).*
 
 Aplicativo mobile criado para auxiliar no acompanhamento do ciclo menstrual, registro de sintomas e disseminação de informações educativas sobre saúde menstrual.
